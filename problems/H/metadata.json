@@ -1,0 +1,8 @@
+{
+  "id": "hastyhaul",
+  "label": "H",
+  "name": "Hasty Haul",
+  "color": "#008f4c",
+  "time_limit": 3.0,
+  "memory_limit_mb": 2048
+}

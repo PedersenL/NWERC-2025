@@ -1,0 +1,8 @@
+{
+  "id": "groupphoto",
+  "label": "G",
+  "name": "Group Photo",
+  "color": "#e99c34",
+  "time_limit": 4.0,
+  "memory_limit_mb": 2048
+}

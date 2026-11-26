@@ -1,0 +1,8 @@
+{
+  "id": "canalcrossing",
+  "label": "C",
+  "name": "Canal Crossing",
+  "color": "#f8db46",
+  "time_limit": 4.0,
+  "memory_limit_mb": 2048
+}

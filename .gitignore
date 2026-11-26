@@ -1,0 +1,9 @@
+# Large raw archive (already extracted into problems/)
+nwerc2025-problems.zip
+
+# Python & local judge artifacts
+__pycache__/
+*.pyc
+.feedback/
+solutions/*.exe
+*.out

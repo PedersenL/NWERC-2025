@@ -1,0 +1,8 @@
+{
+  "id": "kitfinding",
+  "label": "K",
+  "name": "KIT Finding",
+  "color": "#ca3639",
+  "time_limit": 2.0,
+  "memory_limit_mb": 2048
+}

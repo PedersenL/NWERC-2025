@@ -1,0 +1,8 @@
+{
+  "id": "fairshare",
+  "label": "F",
+  "name": "Fair Share",
+  "color": "#4f575c",
+  "time_limit": 3.0,
+  "memory_limit_mb": 2048
+}

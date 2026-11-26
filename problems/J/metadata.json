@@ -1,0 +1,8 @@
+{
+  "id": "jugglingkeys",
+  "label": "J",
+  "name": "Juggling Keys",
+  "color": "#00ade6",
+  "time_limit": 5.0,
+  "memory_limit_mb": 2048
+}

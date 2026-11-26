@@ -1,0 +1,8 @@
+{
+  "id": "arcadecrane",
+  "label": "A",
+  "name": "Arcade Crane",
+  "color": "#a3b48d",
+  "time_limit": 2.0,
+  "memory_limit_mb": 2048
+}

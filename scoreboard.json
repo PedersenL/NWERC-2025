@@ -1,0 +1,22 @@
+{
+  "contest_name": "NWERC 2025 Simulation",
+  "contest_start_time": 1795528601.2315118,
+  "teams": {
+    "My Team": {
+      "solved_count": 2,
+      "total_penalty": 231,
+      "problems": {
+        "B": {
+          "solved": true,
+          "attempts": 10,
+          "solve_time_min": 0
+        },
+        "D": {
+          "solved": true,
+          "attempts": 1,
+          "solve_time_min": 51
+        }
+      }
+    }
+  }
+}

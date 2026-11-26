@@ -1,0 +1,8 @@
+{
+  "id": "erraticlights",
+  "label": "E",
+  "name": "Erratic Lights",
+  "color": "#7cbb5a",
+  "time_limit": 2.0,
+  "memory_limit_mb": 2048
+}

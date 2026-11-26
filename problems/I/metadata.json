@@ -1,0 +1,8 @@
+{
+  "id": "illuminatedstalls",
+  "label": "I",
+  "name": "Illuminated Stalls",
+  "color": "#59317c",
+  "time_limit": 8.0,
+  "memory_limit_mb": 2048
+}

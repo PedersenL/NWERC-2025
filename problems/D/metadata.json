@@ -1,0 +1,8 @@
+{
+  "id": "dreamcatcher",
+  "label": "D",
+  "name": "Dreamcatcher",
+  "color": "#edc0d2",
+  "time_limit": 1.0,
+  "memory_limit_mb": 2048
+}

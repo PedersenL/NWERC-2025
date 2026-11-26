@@ -1,0 +1,110 @@
+[
+  {
+    "id": "arcadecrane",
+    "label": "A",
+    "name": {
+      "en": "Arcade Crane"
+    },
+    "rgb": "#a3b48d",
+    "time_limit": 2.0
+  },
+  {
+    "id": "bisectingbargain",
+    "label": "B",
+    "name": {
+      "en": "Bisecting Bargain"
+    },
+    "rgb": "#a1cdeb",
+    "time_limit": 2.0
+  },
+  {
+    "id": "canalcrossing",
+    "label": "C",
+    "name": {
+      "en": "Canal Crossing"
+    },
+    "rgb": "#f8db46",
+    "time_limit": 4.0
+  },
+  {
+    "id": "dreamcatcher",
+    "label": "D",
+    "name": {
+      "en": "Dreamcatcher"
+    },
+    "rgb": "#edc0d2",
+    "time_limit": 1.0
+  },
+  {
+    "id": "erraticlights",
+    "label": "E",
+    "name": {
+      "en": "Erratic Lights"
+    },
+    "rgb": "#7cbb5a",
+    "time_limit": 2.0
+  },
+  {
+    "id": "fairshare",
+    "label": "F",
+    "name": {
+      "en": "Fair Share"
+    },
+    "rgb": "#4f575c",
+    "time_limit": 3.0
+  },
+  {
+    "id": "groupphoto",
+    "label": "G",
+    "name": {
+      "en": "Group Photo"
+    },
+    "rgb": "#e99c34",
+    "time_limit": 4.0
+  },
+  {
+    "id": "hastyhaul",
+    "label": "H",
+    "name": {
+      "en": "Hasty Haul"
+    },
+    "rgb": "#008f4c",
+    "time_limit": 3.0
+  },
+  {
+    "id": "illuminatedstalls",
+    "label": "I",
+    "name": {
+      "en": "Illuminated Stalls"
+    },
+    "rgb": "#59317c",
+    "time_limit": 8.0
+  },
+  {
+    "id": "jugglingkeys",
+    "label": "J",
+    "name": {
+      "en": "Juggling Keys"
+    },
+    "rgb": "#00ade6",
+    "time_limit": 5.0
+  },
+  {
+    "id": "kitfinding",
+    "label": "K",
+    "name": {
+      "en": "KIT Finding"
+    },
+    "rgb": "#ca3639",
+    "time_limit": 2.0
+  },
+  {
+    "id": "lastchristmas",
+    "label": "L",
+    "name": {
+      "en": "Last Christmas"
+    },
+    "rgb": "#a487ba",
+    "time_limit": 1.0
+  }
+]

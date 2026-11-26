@@ -1,0 +1,8 @@
+{
+  "id": "bisectingbargain",
+  "label": "B",
+  "name": "Bisecting Bargain",
+  "color": "#a1cdeb",
+  "time_limit": 2.0,
+  "memory_limit_mb": 2048
+}
